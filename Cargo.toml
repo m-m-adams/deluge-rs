@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["deluge", "deluge-bsp", "rza1_hal"]

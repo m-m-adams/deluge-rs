@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CLionExternalBuildManager">
+    <target id="5f33fee8-a775-4772-bee1-9b71cc762f57" name="Unnamed" defaultType="TOOL">
+      <configuration id="58608aed-d334-4e3f-8b7f-91c1f89afe2e" name="Unnamed">
+        <build type="TOOL">
+          <tool actionId="Tool_External Tools_cargo build" />
+        </build>
+        <clean type="TOOL">
+          <tool actionId="Tool_External Tools_cargo clean" />
+        </clean>
+      </configuration>
+    </target>
+  </component>
+</project>

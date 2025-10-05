@@ -1,0 +1,15 @@
+# Rust build artifacts
+target/
+
+# Cargo lock file for executables (optional, keep for libraries for reproducible builds)
+Cargo.lock
+
+# IDE-specific files (adjust for your IDE)
+.vscode/ # VS Code
+*.iml # IntelliJ IDEA
+.DS_Store # macOS specific
+Thumb.db # Windows specific
+
+# Operating system generated files
+*.rs.bk
+*.pdb

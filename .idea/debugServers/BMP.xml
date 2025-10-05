@@ -1,0 +1,14 @@
+<component name="DebugServers">
+  <generic-debug-target name="BMP" uniqueID="50d0652b-c56a-4d3c-9d62-1a4ab1849c10">
+    <debugger version="1">
+      <debugger kind="GDB" isBundled="true" />
+      <env />
+    </debugger>
+    <gdbserver enabled="false">
+      <env />
+    </gdbserver>
+    <console enabled="true" port="4444" />
+    <target reset-before="false" />
+    <connection use-custom-script="true" remote-string="/dev/ttyBmpGdb" custom-script="target extended-remote /dev/ttyBmpGdb&#10;monitor reset&#10;monitor auto_scan&#10;attach 1" warmup-ms="500" />
+  </generic-debug-target>
+</component>

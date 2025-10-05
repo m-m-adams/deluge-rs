@@ -1,0 +1,7 @@
+[package]
+name = "deluge-bsp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rza1_hal = {path ="../rza1_hal"}

@@ -1,0 +1,14 @@
+<component name="DebugServers">
+  <generic-debug-target name="JLinkGDB_RTT" uniqueID="3a69e268-f501-49a0-9fef-eb534f7eec6e" selected="true">
+    <debugger version="1">
+      <debugger kind="GDB" isBundled="true" />
+      <env />
+    </debugger>
+    <gdbserver exe="JLinkGDBServer" args="-device R7S721020 -speed 16000 -endian little -if swd -port 3333 -nogui -nohalt -RTTTelnetPort 2334" live-watches-enabled="true">
+      <env script="" />
+    </gdbserver>
+    <console enabled="true" port="2334" />
+    <target reset-after="false" />
+    <connection remote-string="localhost:3333" custom-script="echo Connecting to target...\n&#10;$GDBTargetCommand$&#10;echo Connected to target!\n" warmup-ms="500" />
+  </generic-debug-target>
+</component>
