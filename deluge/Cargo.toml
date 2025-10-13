@@ -10,6 +10,7 @@ deluge-bsp = { version = "0.1.0", path = "../deluge-bsp" }
 rza1_hal = {version = "0.1.0",  path = "../rza1_hal" }
 panic-halt = "1.0.0"
 rtt-target = { version = "0.6"}
+jlink_rtt = "0.2.0"
 
 [build-dependencies]
 arm-targets = {version = "0.3.0"}
