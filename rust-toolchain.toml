@@ -1,5 +1,5 @@
 [toolchain]
-channel = "nightly"
-components = [ "rustfmt", "rustc-dev" ]
-targets = [ "armv7a-none-eabi" ]
+channel = "stable"
+components = ["rustfmt"]
+targets = ["armv7a-none-eabi"]
 profile = "minimal"

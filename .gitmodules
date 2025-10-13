@@ -1,0 +1,3 @@
+[submodule "rtt-target"]
+	path = rtt-target
+	url = https://github.com/m-m-adams/rtt-target

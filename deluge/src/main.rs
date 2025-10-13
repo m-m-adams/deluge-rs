@@ -2,9 +2,14 @@
 #![no_main]
 
 use core::fmt::Write;
-use panic_halt as _;
+use core::panic::PanicInfo;
 use rtt_target::{ChannelMode, rprintln, rtt_init};
 use rza1_hal as hal;
+
+#[panic_handler]
+fn panic(_info: &PanicInfo) -> ! {
+    loop {}
+}
 
 #[cortex_a_rt::entry]
 fn main() -> ! {
@@ -24,8 +29,16 @@ fn main() -> ! {
             }
         }
     };
+
+    unsafe extern "C" {
+        #[link_name = "_SEGGER_RTT"]
+        static mut CONTROL_BLOCK: rtt_target::rtt::RttHeader;
+    }
+
+    let control_block = core::ptr::addr_of_mut!(CONTROL_BLOCK);
+
     let mut output = channels.up.0;
-    writeln!(output, "Hello, world!").ok();
+    writeln!(output, "Hello, world! I'm at {:?}", control_block).ok();
     let p = unsafe { hal::pac::Peripherals::steal() };
     let clock = p.OSTM0;
     // set to free running with no interrupt for now
