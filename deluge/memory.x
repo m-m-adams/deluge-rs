@@ -35,6 +35,12 @@ SECTIONS {
     } > CODE
     .segger_rtt : ALIGN(4)
     {
+        /* ### RTT buffers
+         *
+         * RTT uses background access and won't sync to the cache for reads or writes.
+         * To workaround that we make a section in RAM and then a matching section with the uncached bit set
+         * The linker will load to the normal ram section but link all accesses against the uncached copy
+         */
         __segger_rtt_start = .;
         KEEP(*(.segger_rtt));
         . = ALIGN(4);
