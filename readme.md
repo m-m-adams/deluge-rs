@@ -1,8 +1,9 @@
 Current status: Super draft
+
 1. Compilation works
 2. Uploaded code via JLink GDB works
 3. Debugging works
-4. RTT does not work, it's in the output buffer but not found by the host side
+4. RTT works - may need to specify rtt address of 0x602ff000
 5. No peripherals added yet
 
 rza1_hal:
